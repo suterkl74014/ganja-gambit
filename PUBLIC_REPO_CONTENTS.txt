@@ -1,0 +1,17 @@
+This repository is intentionally showcase-only.
+
+Included:
+- README and GitHub setup instructions
+- Promotional image assets
+- Feedback/contribution guidance
+- GitHub issue templates
+
+Not included:
+- Game/application source code
+- HTML, CSS, or JavaScript application files
+- Server/backend code
+- package.json or dependency manifests
+- Database code or data
+- Environment variables or credentials
+- Deployment configuration
+- Internal development/test files
